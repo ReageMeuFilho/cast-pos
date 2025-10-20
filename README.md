@@ -51,7 +51,7 @@ A modern crypto Point-of-Sale (POS) system built for Web3. Accept USDC payments 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/cast-pos.git
+git clone https://github.com/ReageMeuFilho/cast-pos.git
 cd cast-pos
 ```
 
