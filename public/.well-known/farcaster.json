@@ -1,0 +1,16 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjEyMzQ1LCJ0eXBlIjoiY3VzdG9keSIsImtleSI6IjB4MTIzNDU2Nzg5MGFiY2RlZiJ9",
+    "payload": "eyJkb21haW4iOiJ5b3VyLWRvbWFpbi52ZXJjZWwuYXBwIn0",
+    "signature": "0xabcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Cast-POS",
+    "iconUrl": "https://v0-pos-mini-app.vercel.app/icon-192.jpg",
+    "homeUrl": "https://v0-pos-mini-app.vercel.app",
+    "splashImageUrl": "https://v0-pos-mini-app.vercel.app/icon-512.jpg",
+    "splashBackgroundColor": "#10b981",
+    "webhookUrl": "https://v0-pos-mini-app.vercel.app/api/webhook"
+  }
+}
